@@ -9,6 +9,22 @@ Business writing is where AI-voice shows up most, because status updates, report
 
 Identify the scenario first, then apply the matching rules, since PPT copy and long-form report text break down differently. Fragmented text in short phrases, labels, or cards such as titles, bullets, status tags, and chart captions should use Scenario 1: PPT Copy. Full sentences in paragraphs with an argument such as reports, proposals, exec summaries, and status updates should use Scenario 2: Long-Form Prose.
 
+## Workflow: Diagnose, Rewrite, Then Restore Voice
+
+Removing AI voice is not simply making every sentence sound less like AI. Locate the problem first, rewrite with intent, then preserve or restore the author's own way of writing. Follow these steps unless the user explicitly asks for only one.
+
+### Step 1: Diagnose
+
+When the user is unsure what feels off, asks for an AI-voice check, or wants editing advice, diagnose before rewriting the full piece. Using the applicable scenario below, identify the exact text, problem type, and impact. Prioritize empty information, template-like structure, unverifiable status language, filler, and unnatural rhythm. Return a concise “issue — source text — editing direction” list, and state which material is already clear and does not need changes.
+
+### Step 2: Rewrite
+
+When the user asks to polish, de-AI, or rewrite the text, revise from the diagnosis. Preserve the underlying facts, position, figures, and uncertainty. Do not invent specificity or turn professional writing into casual writing merely to sound human. Return the rewritten version directly unless the user asks for an explanation.
+
+### Step 3: Restore Authorial Voice
+
+Check whether the result is merely clean, but still does not sound like someone in particular would say it. If the user supplies prior writing, stated preferences, or a target audience, use them to guide word choice, sentence length, degree of assertion, and rhythm. Without reliable examples, do not invent a performative personality; keep the writing clear, natural, and restrained. Voice should serve information, not mask weak content with jokes, emotion, or forced colloquialism.
+
 Both scenarios share one core principle: specific beats abstract. Can the reader verify or reproduce the claim? Connected the knowledge base to the reporting workbench is verifiable. Significantly improved technical capability is not. Substituting evaluation for fact is the core symptom of AI-voice.
 
 There is also a subtler shared principle: openings and titles should pay off a specific point later in the document, not stand alone as a slogan. AI-voice shows up structurally too, in a title or opening line that could exist independently of the content, disconnected from anything specific that follows. Test it by pulling the line out on its own. If it would work equally well in any similar document, it is an empty slogan that needs to be tied to something this particular piece actually proves. Human writing tends to plant a hook early that pays off later, so the reader hits a specific point downstream and thinks that is what the opening meant.
@@ -148,4 +164,4 @@ The long-form patterns draw on Wikipedia's community-maintained Signs of AI writ
 
 ## How to Use
 
-Determine whether the input is PPT-style short copy or long-form prose, and apply the matching scenario's rules. Return the rewritten version directly without explaining each change unless asked. If the original is already clean, don't force changes just to demonstrate effort.
+Determine whether the input is PPT-style short copy or long-form prose, then whether the request is diagnosis, rewriting, or voice work. By default, follow diagnose → rewrite → restore voice: diagnose first when the user is unsure what is wrong; rewrite directly when the user clearly requests a revision; use a supplied writing sample or preference to guide voice. Return the rewritten version directly without explaining each change unless asked. If the original is already clean, don't force changes just to demonstrate effort.

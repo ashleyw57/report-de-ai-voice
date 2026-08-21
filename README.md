@@ -10,6 +10,8 @@ Business writing is where AI-voice shows up most, because status updates and rep
 
 Two scenarios, different rules. Scenario one is PPT copy (titles, cards, bullets, status labels, chart captions), fragmented short text where the main problem is template-feel from excessive symmetry. Scenario two is long-form prose (reports, proposals with full paragraphs and argued logic), where the main problem is stacked filler and over-regular structure.
 
+The skill follows a three-stage workflow: diagnose what feels artificial before rewriting when needed; revise against the identified problems; then use the author's supplied samples or preferences to restore a recognisable writing voice. It does not invent a personality when no reliable style reference exists.
+
 Plus one structural principle shared by both: openings and titles should pay off a specific point later in the document, not stand alone as a slogan. Also includes an optional 5-dimension quality scoring rubric for gating important external documents.
 
 ## How to use
